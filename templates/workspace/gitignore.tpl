@@ -1,0 +1,10 @@
+decompiled/
+extracted/
+dumps/
+gamedocs/
+logs/
+backups/
+.gmf/
+gmf.local.json
+gmf.profile.json
+gmf.plan.json
